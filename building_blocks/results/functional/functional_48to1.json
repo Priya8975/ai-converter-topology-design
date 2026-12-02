@@ -1,0 +1,17 @@
+{
+ "set": "48to1",
+ "distinct_circuits": 138,
+ "functional_circuits": 12,
+ "families": {
+  "1 - 2*D": {
+   "circuits": 69,
+   "functional": 6,
+   "mean_idle_parts": 1.71
+  },
+  "2*D - 1": {
+   "circuits": 69,
+   "functional": 6,
+   "mean_idle_parts": 1.71
+  }
+ }
+}

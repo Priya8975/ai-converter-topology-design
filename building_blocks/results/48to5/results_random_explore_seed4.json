@@ -1,0 +1,18 @@
+{
+ "method": "random",
+ "seed": 4,
+ "budget": 60000,
+ "spec": "48to5",
+ "repeat_reward": 0.0,
+ "entropy": 0.03,
+ "seconds": 27.6,
+ "distinct_meeting_spec": 0,
+ "curve": [],
+ "outcomes": {
+  "dangling": 43764,
+  "short/open": 15839,
+  "not a converter": 337,
+  "misses spec": 60
+ },
+ "found": {}
+}

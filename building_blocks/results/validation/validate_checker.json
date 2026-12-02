@@ -1,0 +1,655 @@
+[
+ {
+  "group": "twelve basic converters",
+  "name": "Buck",
+  "source": "Fig. 6.14(a)",
+  "textbook": "D",
+  "general_checker": "D",
+  "general_ok": true,
+  "extended_checker": "D",
+  "extended_ok": true,
+  "ms_general": 0.85,
+  "ms_extended": 1.65,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n0",
+     "vin",
+     "0"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "n0",
+     "n1"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Boost",
+  "source": "Fig. 6.14(b)",
+  "textbook": "1/(1 - D)",
+  "general_checker": "-1/(D - 1)",
+  "general_ok": true,
+  "extended_checker": "-1/(D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.59,
+  "ms_extended": 1.49,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n0",
+     "0",
+     "n1"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "vin",
+     "n0"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Buck-boost",
+  "source": "Fig. 6.14(c)",
+  "textbook": "-D/(1 - D)",
+  "general_checker": "D/(D - 1)",
+  "general_ok": true,
+  "extended_checker": "D/(D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.78,
+  "ms_extended": 1.41,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n0",
+     "vin",
+     "n1"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "n0",
+     "0"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Noninverting buck-boost",
+  "source": "Fig. 6.14(d)",
+  "textbook": "D/(1 - D)",
+  "general_checker": "-D/(D - 1)",
+  "general_ok": true,
+  "extended_checker": "-D/(D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.59,
+  "ms_extended": 1.11,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n0",
+     "vin",
+     "0"
+    ],
+    [
+     "n1",
+     "0",
+     "n2"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "n0",
+     "n1"
+    ]
+   ],
+   "load": [
+    "n2",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "\u0106uk",
+  "source": "Fig. 6.14(e)",
+  "textbook": "-D/(1 - D)",
+  "general_checker": "D/(D - 1)",
+  "general_ok": true,
+  "extended_checker": "D/(D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.87,
+  "ms_extended": 2.24,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "0",
+     "n1",
+     "n2"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "vin",
+     "n1"
+    ],
+    [
+     "C",
+     "n1",
+     "n2"
+    ],
+    [
+     "L",
+     "n2",
+     "n3"
+    ]
+   ],
+   "load": [
+    "n3",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "SEPIC",
+  "source": "Fig. 6.14(f)",
+  "textbook": "D/(1 - D)",
+  "general_checker": "-D/(D - 1)",
+  "general_ok": true,
+  "extended_checker": "-D/(D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.69,
+  "ms_extended": 2.09,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n1",
+     "0",
+     "x1"
+    ],
+    [
+     "n2",
+     "x2",
+     "n3"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "vin",
+     "n1"
+    ],
+    [
+     "C",
+     "n1",
+     "n2"
+    ],
+    [
+     "L",
+     "n2",
+     "0"
+    ]
+   ],
+   "load": [
+    "n3",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Inverse SEPIC (Zeta)",
+  "source": "Fig. 6.14(g)",
+  "textbook": "D/(1 - D)",
+  "general_checker": "-D/(D - 1)",
+  "general_ok": true,
+  "extended_checker": "-D/(D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.67,
+  "ms_extended": 1.64,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n1",
+     "vin",
+     "x1"
+    ],
+    [
+     "n2",
+     "x2",
+     "0"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "n1",
+     "0"
+    ],
+    [
+     "C",
+     "n1",
+     "n2"
+    ],
+    [
+     "L",
+     "n2",
+     "n3"
+    ]
+   ],
+   "load": [
+    "n3",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Buck\u00b2",
+  "source": "Fig. 6.14(h)",
+  "textbook": "D**2",
+  "general_checker": "D**2",
+  "general_ok": true,
+  "extended_checker": "D**2",
+  "extended_ok": true,
+  "ms_general": 0.65,
+  "ms_extended": 1.68,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n0",
+     "vin",
+     "0"
+    ],
+    [
+     "n2",
+     "n1",
+     "0"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "n0",
+     "n1"
+    ],
+    [
+     "C",
+     "n1",
+     "0"
+    ],
+    [
+     "L",
+     "n2",
+     "n3"
+    ]
+   ],
+   "load": [
+    "n3",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Bridge",
+  "source": "Fig. 6.15(a)",
+  "textbook": "2*D - 1",
+  "general_checker": "2*D - 1",
+  "general_ok": true,
+  "extended_checker": "2*D - 1",
+  "extended_ok": true,
+  "ms_general": 0.59,
+  "ms_extended": 1.7,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n0",
+     "vin",
+     "0"
+    ],
+    [
+     "n1",
+     "0",
+     "vin"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "n0",
+     "n2"
+    ]
+   ],
+   "load": [
+    "n2",
+    "n1"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Current-fed bridge",
+  "source": "Fig. 6.15(b)",
+  "textbook": "1/(2*D - 1)",
+  "general_checker": "1/(2*D - 1)",
+  "general_ok": true,
+  "extended_checker": "1/(2*D - 1)",
+  "extended_ok": true,
+  "ms_general": 1.5,
+  "ms_extended": 1.81,
+  "note": "(grid without D = 0.5)",
+  "circuit": {
+   "switches": [
+    [
+     "np",
+     "nb",
+     "0"
+    ],
+    [
+     "nn",
+     "0",
+     "nb"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "vin",
+     "nb"
+    ]
+   ],
+   "load": [
+    "np",
+    "nn"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Watkins-Johnson",
+  "source": "Fig. 6.15(c)",
+  "textbook": "(2*D - 1)/D",
+  "general_checker": "(2*D - 1)/D",
+  "general_ok": true,
+  "extended_checker": "(2*D - 1)/D",
+  "extended_ok": true,
+  "ms_general": 0.75,
+  "ms_extended": 1.68,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "na",
+     "vin",
+     "0"
+    ],
+    [
+     "nb",
+     "n1",
+     "vin"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "na",
+     "nb"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "twelve basic converters",
+  "name": "Inverse Watkins-Johnson",
+  "source": "Fig. 6.15(d)",
+  "textbook": "D/(2*D - 1)",
+  "general_checker": "D/(2*D - 1)",
+  "general_ok": true,
+  "extended_checker": "D/(2*D - 1)",
+  "extended_ok": true,
+  "ms_general": 0.52,
+  "ms_extended": 1.79,
+  "note": "(grid without D = 0.5)",
+  "circuit": {
+   "switches": [
+    [
+     "na",
+     "n1",
+     "0"
+    ],
+    [
+     "nb",
+     "vin",
+     "n1"
+    ]
+   ],
+   "passives": [
+    [
+     "L",
+     "na",
+     "nb"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "capacitor loops",
+  "name": "2:1 switched-capacitor",
+  "source": "SC ladder cell",
+  "textbook": "1/2",
+  "general_checker": "rejected: short circu",
+  "general_ok": false,
+  "extended_checker": "1/2",
+  "extended_ok": true,
+  "ms_general": 0.13,
+  "ms_extended": 1.59,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "nt",
+     "vin",
+     "n1"
+    ],
+    [
+     "nb",
+     "n1",
+     "0"
+    ]
+   ],
+   "passives": [
+    [
+     "C",
+     "nt",
+     "nb"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "capacitor loops",
+  "name": "SC doubler",
+  "source": "SC charge pump",
+  "textbook": "2",
+  "general_checker": "rejected: short circu",
+  "general_ok": false,
+  "extended_checker": "2",
+  "extended_ok": true,
+  "ms_general": 0.1,
+  "ms_extended": 1.45,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "nt",
+     "vin",
+     "n1"
+    ],
+    [
+     "nb",
+     "0",
+     "vin"
+    ]
+   ],
+   "passives": [
+    [
+     "C",
+     "nt",
+     "nb"
+    ]
+   ],
+   "load": [
+    "n1",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "capacitor loops",
+  "name": "2:1 SC stage + buck",
+  "source": "hybrid",
+  "textbook": "D/2",
+  "general_checker": "rejected: short circu",
+  "general_ok": false,
+  "extended_checker": "D/2",
+  "extended_ok": true,
+  "ms_general": 0.11,
+  "ms_extended": 1.82,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "nt",
+     "vin",
+     "n1"
+    ],
+    [
+     "nb",
+     "n1",
+     "0"
+    ],
+    [
+     "n2",
+     "n1",
+     "0"
+    ]
+   ],
+   "passives": [
+    [
+     "C",
+     "nt",
+     "nb"
+    ],
+    [
+     "C",
+     "n1",
+     "0"
+    ],
+    [
+     "L",
+     "n2",
+     "n3"
+    ]
+   ],
+   "load": [
+    "n3",
+    "0"
+   ]
+  }
+ },
+ {
+  "group": "capacitor loops",
+  "name": "HSCBC",
+  "source": "S1,S3 during D; S2,S4 during 1\u2212D",
+  "textbook": "D/2",
+  "general_checker": "rejected: short circu",
+  "general_ok": false,
+  "extended_checker": "D/2",
+  "extended_ok": true,
+  "ms_general": 0.11,
+  "ms_extended": 4.04,
+  "note": "",
+  "circuit": {
+   "switches": [
+    [
+     "n2",
+     "vin",
+     "n3"
+    ],
+    [
+     "n4",
+     "n3",
+     "0"
+    ]
+   ],
+   "passives": [
+    [
+     "C",
+     "n2",
+     "n4"
+    ],
+    [
+     "C",
+     "n3",
+     "0"
+    ],
+    [
+     "L",
+     "n4",
+     "n6"
+    ]
+   ],
+   "load": [
+    "n6",
+    "0"
+   ]
+  }
+ }
+]

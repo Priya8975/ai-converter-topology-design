@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.raw
+*.log
+*.net
+building_blocks/results/*/ltspice_netlists/

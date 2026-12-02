@@ -1,0 +1,1 @@
+{"error": "[Errno 2] No such file or directory: '80200150ee7b.raw'", "ok": false, "circuit": {"switches": [["0", "n0", "n1"], ["vin", "n1", "n0"]], "passives": [["L", "n2", "n1"], ["L", "n2", "n3"], ["C", "n0", "n2"]], "load": ["n0", "n3"]}}

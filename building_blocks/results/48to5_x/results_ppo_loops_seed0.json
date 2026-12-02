@@ -1,0 +1,28 @@
+{
+ "method": "ppo",
+ "seed": 0,
+ "budget": 60000,
+ "spec": "48to5_x",
+ "mode": "",
+ "repeat_reward": 0.0,
+ "novel_bonus": 0.5,
+ "entropy": 0.1,
+ "graded": true,
+ "nov": 0.3,
+ "restart": 0.3,
+ "elite": false,
+ "eff_gain": "10",
+ "seconds": 157.6,
+ "distinct_meeting_spec": 0,
+ "distinct_close": 0,
+ "curve": [],
+ "outcomes": {
+  "dangling": 9644,
+  "short/open": 5473,
+  "misses spec": 44,
+  "not a converter": 43944,
+  "no output": 927
+ },
+ "found": {},
+ "hits": []
+}

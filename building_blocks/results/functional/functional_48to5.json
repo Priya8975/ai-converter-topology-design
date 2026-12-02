@@ -1,0 +1,42 @@
+{
+ "set": "48to5",
+ "distinct_circuits": 98,
+ "functional_circuits": 17,
+ "families": {
+  "1 - 2*D": {
+   "circuits": 44,
+   "functional": 5,
+   "mean_idle_parts": 1.77
+  },
+  "2*D - 1": {
+   "circuits": 49,
+   "functional": 7,
+   "mean_idle_parts": 1.78
+  },
+  "(2*D - 1)/(D*(D - 1))": {
+   "circuits": 1,
+   "functional": 1,
+   "mean_idle_parts": 0.0
+  },
+  "-(D**2 + D - 1)/D": {
+   "circuits": 1,
+   "functional": 1,
+   "mean_idle_parts": 0.0
+  },
+  "(D - 1)**2/D": {
+   "circuits": 1,
+   "functional": 1,
+   "mean_idle_parts": 0.0
+  },
+  "(D - 1)**2": {
+   "circuits": 1,
+   "functional": 1,
+   "mean_idle_parts": 0.0
+  },
+  "D**2": {
+   "circuits": 1,
+   "functional": 1,
+   "mean_idle_parts": 0.0
+  }
+ }
+}

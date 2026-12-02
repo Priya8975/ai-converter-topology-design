@@ -1,0 +1,28 @@
+{
+ "method": "random",
+ "seed": 0,
+ "budget": 60000,
+ "spec": "48to5_h",
+ "mode": "",
+ "repeat_reward": 0.2,
+ "novel_bonus": 0.5,
+ "entropy": 0.01,
+ "graded": false,
+ "nov": 0.0,
+ "restart": 0.0,
+ "elite": false,
+ "eff_gain": "10",
+ "seconds": 20.6,
+ "distinct_meeting_spec": 0,
+ "distinct_close": 0,
+ "curve": [],
+ "outcomes": {
+  "dangling": 43676,
+  "short/open": 14867,
+  "no output": 542,
+  "not a converter": 870,
+  "misses spec": 45
+ },
+ "found": {},
+ "hits": []
+}

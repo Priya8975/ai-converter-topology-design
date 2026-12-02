@@ -1,0 +1,27 @@
+{
+ "set": "12to24",
+ "distinct_circuits": 444,
+ "functional_circuits": 376,
+ "families": {
+  "-1/(D - 1)": {
+   "circuits": 134,
+   "functional": 106,
+   "mean_idle_parts": 0.42
+  },
+  "-D/(D - 1)": {
+   "circuits": 88,
+   "functional": 78,
+   "mean_idle_parts": 0.23
+  },
+  "1/D": {
+   "circuits": 134,
+   "functional": 114,
+   "mean_idle_parts": 0.3
+  },
+  "-(D - 1)/D": {
+   "circuits": 88,
+   "functional": 78,
+   "mean_idle_parts": 0.23
+  }
+ }
+}

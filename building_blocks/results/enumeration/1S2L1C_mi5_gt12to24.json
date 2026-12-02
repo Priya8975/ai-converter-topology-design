@@ -1,0 +1,267 @@
+{
+ "bag": [
+  1,
+  2,
+  1
+ ],
+ "name": "1S2L1C",
+ "terminals": 11,
+ "max_internal": 5,
+ "checker": "general",
+ "wirings_total": 6331328,
+ "sampled": false,
+ "wirings_checked": 6331328,
+ "outcomes": {
+  "dangling": 5340800,
+  "short/open": 831584,
+  "not a converter": 136480,
+  "converter": 22464
+ },
+ "D_grid": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9
+ ],
+ "families": {
+  "-1/(D - 1)": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    1.1111111111,
+    1.25,
+    1.4285714286,
+    1.6666666667,
+    2.0,
+    2.5,
+    3.3333333333,
+    5.0,
+    10.0
+   ],
+   "min_abs": 1.1111111111,
+   "max_abs": 10.0,
+   "meets_spec_wirings": 2112,
+   "meets_spec_circuits": 134
+  },
+  "1/(D - 1)": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    -1.1111111111,
+    -1.25,
+    -1.4285714286,
+    -1.6666666667,
+    -2.0,
+    -2.5,
+    -3.3333333333,
+    -5.0,
+    -10.0
+   ],
+   "min_abs": 1.1111111111,
+   "max_abs": 10.0,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "-1/D": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    -10.0,
+    -5.0,
+    -3.3333333333,
+    -2.5,
+    -2.0,
+    -1.6666666667,
+    -1.4285714286,
+    -1.25,
+    -1.1111111111
+   ],
+   "min_abs": 1.1111111111,
+   "max_abs": 10.0,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "1/D": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    10.0,
+    5.0,
+    3.3333333333,
+    2.5,
+    2.0,
+    1.6666666667,
+    1.4285714286,
+    1.25,
+    1.1111111111
+   ],
+   "min_abs": 1.1111111111,
+   "max_abs": 10.0,
+   "meets_spec_wirings": 2112,
+   "meets_spec_circuits": 134
+  },
+  "1 - D": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    0.9,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.1
+   ],
+   "min_abs": 0.1,
+   "max_abs": 0.9,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "D - 1": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    -0.9,
+    -0.8,
+    -0.7,
+    -0.6,
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1
+   ],
+   "min_abs": 0.1,
+   "max_abs": 0.9,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "-D": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    -0.1,
+    -0.2,
+    -0.3,
+    -0.4,
+    -0.5,
+    -0.6,
+    -0.7,
+    -0.8,
+    -0.9
+   ],
+   "min_abs": 0.1,
+   "max_abs": 0.9,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "D": {
+   "wirings": 2112,
+   "M_vectors": 1,
+   "M": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+   ],
+   "min_abs": 0.1,
+   "max_abs": 0.9,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "D/(D - 1)": {
+   "wirings": 1392,
+   "M_vectors": 1,
+   "M": [
+    -0.1111111111,
+    -0.25,
+    -0.4285714286,
+    -0.6666666667,
+    -1.0,
+    -1.5,
+    -2.3333333333,
+    -4.0,
+    -9.0
+   ],
+   "min_abs": 0.1111111111,
+   "max_abs": 9.0,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "-D/(D - 1)": {
+   "wirings": 1392,
+   "M_vectors": 1,
+   "M": [
+    0.1111111111,
+    0.25,
+    0.4285714286,
+    0.6666666667,
+    1.0,
+    1.5,
+    2.3333333333,
+    4.0,
+    9.0
+   ],
+   "min_abs": 0.1111111111,
+   "max_abs": 9.0,
+   "meets_spec_wirings": 1392,
+   "meets_spec_circuits": 88
+  },
+  "(D - 1)/D": {
+   "wirings": 1392,
+   "M_vectors": 1,
+   "M": [
+    -9.0,
+    -4.0,
+    -2.3333333333,
+    -1.5,
+    -1.0,
+    -0.6666666667,
+    -0.4285714286,
+    -0.25,
+    -0.1111111111
+   ],
+   "min_abs": 0.1111111111,
+   "max_abs": 9.0,
+   "meets_spec_wirings": 0,
+   "meets_spec_circuits": 0
+  },
+  "-(D - 1)/D": {
+   "wirings": 1392,
+   "M_vectors": 1,
+   "M": [
+    9.0,
+    4.0,
+    2.3333333333,
+    1.5,
+    1.0,
+    0.6666666667,
+    0.4285714286,
+    0.25,
+    0.1111111111
+   ],
+   "min_abs": 0.1111111111,
+   "max_abs": 9.0,
+   "meets_spec_wirings": 1392,
+   "meets_spec_circuits": 88
+  }
+ },
+ "seconds": 23.5,
+ "ground_truth": {
+  "spec": "12to24",
+  "wirings_meeting_spec": 7008,
+  "distinct_circuits": 444
+ }
+}
